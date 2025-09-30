@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: dynamic-query
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://47.93.54.65:3306/white_shark?allowMultiQueries=true&autoReconnect=true&useSSL=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+    username: root
+    password: HNgsws1962!
+  redis:
+    host: r-2zes2buem4d9zfm7v2pd.redis.rds.aliyuncs.com
+    port: 6379
+    database: 1
+    username: white_shark_redis
+    password: CHNgswsZhang1962!
+    connect-timeout: 5s
+    timeout: 5s
+    lettuce:
+      pool:
+        min-idle: 0
+        max-idle: 8
+        max-active: 8
+        # 从连接池获取连接 最大超时时间，小于等于0则表示不会超时
+        max-wait: 4000ms
+
+logging:
+  level:
+    root: info
+
